@@ -1,0 +1,1614 @@
+
+/* ==============================
+   MAIN PAGE
+================================ */
+
+.step2-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #f7f8fa;
+  color: #101828;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.step2-page *,
+.step2-page *::before,
+.step2-page *::after {
+  box-sizing: border-box;
+}
+
+/* ==============================
+   HEADER
+================================ */
+
+.step2-header {
+  width: 100%;
+  min-height: 125px;
+  padding: 10px 5.3%;
+  background: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.step2-header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0 0 12px;
+  color: #080808;
+}
+
+.step2-header p {
+  font-size: 14px;
+  margin: 0;
+  color: #101010;
+}
+
+.step2-badge {
+  border: 1px solid #e64b18;
+  color: #d9430c;
+  border-radius: 30px;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: 600;
+  white-space: nowrap;
+  margin-top: 10px;
+}
+
+/* ==============================
+   IMAGE BANNER
+================================ */
+
+.step2-banner {
+  width: 100%;
+  height: 270px;
+  background: #092f65;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.step2-banner.has-image {
+  display: block;
+}
+
+.step2-banner-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.step2-banner h2 {
+  color: #fff;
+  font-size: 36px;
+  font-weight: 700;
+  text-align: center;
+  margin: 0;
+}
+
+.step2-banner-camera {
+  position: absolute;
+  top: 25px;
+  right: 25px;
+  width: 40px;
+  height: 40px;
+  background: #0799ee;
+  color: #fff;
+  border-radius: 6px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  z-index: 5;
+}
+
+/* ==============================
+   MAIN CONTENT
+================================ */
+
+.step2-content {
+  width: 89.5%;
+  max-width: 1660px;
+  margin: 0 auto;
+  padding: 30px 0 50px;
+}
+
+/* ==============================
+   BACK BUTTON
+================================ */
+
+.step2-back-btn {
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #101828;
+  cursor: pointer;
+  padding: 0;
+  margin: 0 0 35px;
+}
+
+.step2-back-btn:hover {
+  color: #d9430c;
+}
+
+/* ==============================
+   BODY LAYOUT
+================================ */
+
+.step2-layout {
+  display: grid;
+  grid-template-columns: 296px minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+}
+
+/* ==============================
+   SIDEBAR
+================================ */
+
+.step2-sidebar {
+  background: #fff;
+  border: 1px solid #d9d9d9;
+  border-radius: 20px;
+  padding: 30px 19px;
+  position: static;
+  top: auto;
+}
+
+.step2-sidebar h5 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #667085;
+  margin: 0 0 22px;
+}
+
+.step2-progress-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.step2-progress-item {
+  min-height: 55px;
+  padding: 10px 12px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  color: #101828;
+  line-height: 1.4;
+}
+
+.step2-step-number {
+  width: 25px;
+  height: 25px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #082f68;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.step2-progress-highlight {
+  background: #fff0e9;
+  color: #c44312;
+  border-bottom: 1px solid #e85b2b;
+  font-weight: 600;
+}
+
+.step2-progress-highlight .step2-step-number {
+  background: #c94b17;
+}
+
+/* ==============================
+   FORM CONTENT
+================================ */
+
+.step2-form-content {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* ==============================
+   FORM CARD
+================================ */
+
+.step2-card {
+  width: 100%;
+  background: #fff;
+  border: 1px solid #d9d9d9;
+  border-radius: 20px;
+  padding: 40px;
+}
+
+.step2-card h2 {
+  color: #092f65;
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.step2-divider {
+  width: 100%;
+  height: 1px;
+  background: #d9d9d9;
+  margin: 30px 0 35px;
+}
+
+/* ==============================
+   FORM FIELDS
+================================ */
+
+.step2-field {
+  width: 100%;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.step2-field:last-child {
+  margin-bottom: 0;
+}
+
+.step2-field label {
+  font-size: 16px;
+  font-weight: 600;
+  color: #101828;
+}
+
+.step2-required {
+  color: #e04422;
+}
+
+.step2-optional {
+  color: #667085;
+  font-size: 14px;
+  font-weight: 400;
+  font-style: italic;
+}
+
+/* ==============================
+   GRID
+================================ */
+
+.step2-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 28px;
+  row-gap: 0;
+}
+
+.step2-full-width {
+  grid-column: 1 / -1;
+}
+
+/* ==============================
+   INPUTS & SELECT
+================================ */
+
+.step2-field input:not([type="radio"]),
+.step2-field select,
+.step2-field textarea {
+  width: 100%;
+  min-width: 0;
+  height: 53px;
+  border: 1px solid #cfcfcf;
+  border-radius: 9px;
+  background: #fff;
+  color: #101828;
+  font-size: 16px;
+  font-family: inherit;
+  padding: 0 14px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.step2-field input:focus,
+.step2-field select:focus,
+.step2-field textarea:focus {
+  border-color: #0b4a8f;
+}
+
+.step2-field input::placeholder {
+  color: #8b929c;
+}
+
+.step2-field select {
+  cursor: pointer;
+}
+
+.step2-field select:disabled {
+  background: #f3f4f6;
+  cursor: not-allowed;
+  color: #98a2b3;
+}
+
+/* ==============================
+   RADIO BUTTONS
+================================ */
+
+.step2-radio-group {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.step2-radio-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  cursor: pointer;
+  font-size: 16px;
+  color: #344054;
+  font-weight: 400;
+}
+
+.step2-radio-option input[type="radio"] {
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  accent-color: #e64b18;
+  cursor: pointer;
+}
+
+.step2-radio-option input:checked + span {
+  color: #101828;
+  font-weight: 600;
+}
+
+.step2-coverage-radio {
+  margin-bottom: 35px;
+}
+
+/* ==============================
+   PARTICIPATION SETTINGS
+================================ */
+
+.step2-participation-field {
+  margin-top: 30px;
+}
+
+.step2-help-text {
+  color: #667085;
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* ==============================
+   TEXT EDITOR
+================================ */
+
+.step2-editor {
+  width: 100%;
+  border: 1px solid #cfcfcf;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.step2-editor-toolbar {
+  width: 100%;
+  min-height: 35px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 5px 12px;
+  background: #f2f2f2;
+}
+
+.step2-editor-toolbar button {
+  border: none;
+  background: transparent;
+  color: #667085;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.step2-editor-toolbar button:hover {
+  color: #c44312;
+}
+
+.step2-field .step2-editor textarea {
+  width: 100%;
+  height: 140px;
+  resize: vertical;
+  border: none;
+  border-radius: 0;
+  padding: 12px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* ==============================
+   BOTTOM ACTION BUTTONS
+================================ */
+
+.step2-bottom-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  padding: 10px 0 20px;
+}
+
+.step2-cancel-btn,
+.step2-next-btn {
+  background: #c34416;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 15px 32px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.step2-next-btn:hover {
+  background: #a93811;
+}
+
+.step2-cancel-btn {
+  border: 1px solid #d0d5dd;
+  background: #fff;
+  color: #344054;
+}
+
+
+
+.step2-cancel-btn:hover {
+  background: #f2f4f7;
+}
+
+.step2-next-btn:hover {
+  background: #b93a0e;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 1100px) {
+  .step2-content {
+    width: 94%;
+  }
+
+  .step2-layout {
+    grid-template-columns: 250px minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .step2-card {
+    padding: 28px;
+  }
+}
+
+@media (max-width: 768px) {
+  .step2-header {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .step2-header h1 {
+    font-size: 27px;
+  }
+
+  .step2-header p {
+    font-size: 14px;
+  }
+
+  .step2-badge {
+    margin-top: 0;
+  }
+
+  .step2-banner {
+    height: 200px;
+  }
+
+  .step2-banner h2 {
+    font-size: 25px;
+  }
+
+  .step2-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .step2-sidebar {
+    position: static;
+  }
+
+  .step2-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .step2-full-width {
+    grid-column: auto;
+  }
+
+  .step2-card {
+    padding: 22px;
+  }
+
+  .step2-radio-group {
+    gap: 20px;
+  }
+
+  .step2-bottom-actions {
+    flex-direction: column;
+  }
+
+  .step2-cancel-btn,
+  .step2-next-btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .step2-content {
+    width: 94%;
+  }
+
+  .step2-card {
+    padding: 17px;
+    border-radius: 13px;
+  }
+
+  .step2-card h2 {
+    font-size: 19px;
+  }
+
+  .step2-progress-item {
+    font-size: 14px;
+  }
+}
+
+.step2-character-count {
+  text-align: right;
+  font-size: 13px;
+  color: #667085;
+  margin-top: 6px;
+  padding-right: 2px;
+}
+
+
+/* ============================= */
+/* NOTIFICATIONS CARD */
+/* ============================= */
+
+.step2-notifications-card {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.step2-notification-heading {
+  font-size: 17px;
+  font-weight: 600;
+  color: #172b4d;
+  margin: 24px 0;
+}
+
+.step2-notification-toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin: 24px 0 30px;
+}
+
+.step2-notification-toggle-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.step2-notification-toggle-info strong {
+  font-size: 15px;
+  font-weight: 600;
+  color: #172b4d;
+}
+
+.step2-notification-toggle-info p {
+  font-size: 14px;
+  color: #64748b;
+  margin: 0;
+}
+
+/* Toggle Switch */
+
+.step2-toggle {
+  width: 54px;
+  height: 30px;
+  min-width: 54px;
+  border: none;
+  border-radius: 30px;
+  background: #cbd5e1;
+  cursor: pointer;
+  padding: 3px;
+  transition: background 0.25s ease;
+  display: flex;
+  align-items: center;
+}
+
+.step2-toggle span {
+  width: 24px;
+  height: 24px;
+  background: #fff;
+  border-radius: 50%;
+  transition: transform 0.25s ease;
+}
+
+.step2-toggle.active {
+  background: #df4e19;
+}
+
+.step2-toggle.active span {
+  transform: translateX(24px);
+}
+
+/* Notification Editor */
+
+.step2-notification-editor {
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.step2-notification-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 12px;
+  background: #f1f1f1;
+}
+
+.step2-notification-toolbar button {
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: #64748b;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.step2-notification-toolbar button:hover {
+  color: #172b4d;
+}
+
+.step2-notification-editor textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  border: none;
+  outline: none;
+  resize: vertical;
+  padding: 12px;
+  min-height: 100px;
+  font-size: 15px;
+  font-family: inherit;
+  color: #172b4d;
+  background: white;
+}
+
+.step2-notification-editor textarea:focus {
+  outline: none;
+}
+
+.step2-notifications-card > .step2-divider {
+  margin: 30px 0;
+}
+
+.step2-notifications-card .step2-field {
+  margin-bottom: 25px;
+}
+
+.step2-notifications-card .step2-character-count {
+  text-align: right;
+  font-size: 14px;
+  color: #64748b;
+  margin-top: 8px;
+}
+
+/* BOTTOM ACTION BUTTONS */
+
+.step2-bottom-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 40px;
+  margin-bottom: 30px;
+}
+
+.step2-go-back-btn {
+  background: #f9ddd3;
+  color: #172b4d;
+  border: none;
+  border-radius: 10px;
+  padding: 15px 32px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.step2-go-back-btn:hover {
+  background: #f4cbbb;
+}
+
+.step2-next-btn {
+  background: #c34416;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 15px 32px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.step2-next-btn:hover {
+  background: #a93811;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .step2-notification-toggle-row {
+    gap: 12px;
+  }
+
+  .step2-notification-toggle-info p {
+    line-height: 1.5;
+  }
+
+  .step2-bottom-actions {
+    gap: 15px;
+  }
+
+  .step2-go-back-btn,
+  .step2-next-btn {
+    padding: 13px 20px;
+  }
+}
+
+.step2-error {
+  color: #dc2626;
+  font-size: 13px;
+  margin-top: 6px;
+  margin-bottom: 0;
+  line-height: 1.4;
+  font-weight: 400;
+}
+
+
+/* ==============================
+   NEXT BUTTON
+================================ */
+
+.step2-next-btn {
+  background: #c74616;
+  color: #ffffff;
+  border: none;
+  padding: 12px 35px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.step2-next-btn:hover {
+  background: #c74616;
+}
+
+.step2-next-btn:active {
+  transform: scale(0.97);
+}
+
+/* ==============================
+   EDITOR TOOLBAR BUTTONS
+================================ */
+
+.step2-editor-toolbar button,
+.step2-notification-toolbar button {
+  cursor: pointer;
+  padding: 7px 14px;
+  border: 1px solid #d0d5dd;
+  background: #ffffff;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #344054;
+  margin-right: 5px;
+  transition: 0.2s ease;
+}
+
+.step2-editor-toolbar button:hover,
+.step2-notification-toolbar button:hover {
+  background: #fff1e8;
+  border-color: #f97316;
+  color: #f97316;
+}
+
+
+/* =================================
+   STEP 2 - COMPACT CARD DESIGN
+================================= */
+
+/* Main Cards */
+.step2-card {
+  padding: 26px 30px;
+  border-radius: 15px;
+}
+
+/* Card Heading */
+.step2-card h2 {
+  font-size: 19px;
+}
+
+/* Divider */
+.step2-divider {
+  margin: 20px 0 24px;
+}
+
+/* Form Fields */
+.step2-field {
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.step2-field label {
+  font-size: 14px;
+}
+
+.step2-optional {
+  font-size: 12px;
+}
+
+/* Input, Select and Textarea */
+.step2-field input:not([type="radio"]),
+.step2-field select,
+.step2-field textarea {
+  height: 43px;
+  font-size: 14px;
+  padding: 0 11px;
+  border-radius: 7px;
+}
+
+/* Grid Spacing */
+.step2-grid {
+  column-gap: 22px;
+}
+
+/* Radio Buttons */
+.step2-radio-group {
+  gap: 28px;
+}
+
+.step2-radio-option {
+  font-size: 14px;
+  gap: 8px;
+}
+
+.step2-radio-option input[type="radio"] {
+  width: 17px;
+  height: 17px;
+}
+
+/* Help Text */
+.step2-help-text {
+  font-size: 12px;
+}
+
+/* Editor */
+.step2-editor-toolbar {
+  min-height: 32px;
+  padding: 4px 9px;
+}
+
+.step2-editor-toolbar button,
+.step2-notification-toolbar button {
+  font-size: 13px;
+  padding: 5px 10px;
+}
+
+.step2-field .step2-editor textarea {
+  height: 110px;
+  font-size: 14px;
+  padding: 10px;
+}
+
+/* Notification Section */
+.step2-notification-heading {
+  font-size: 15px;
+  margin: 18px 0;
+}
+
+.step2-notification-toggle-row {
+  margin: 18px 0 22px;
+  gap: 15px;
+}
+
+.step2-notification-toggle-info strong {
+  font-size: 14px;
+}
+
+.step2-notification-toggle-info p {
+  font-size: 12px;
+}
+
+/* Toggle Switch */
+.step2-toggle {
+  width: 46px;
+  height: 26px;
+  min-width: 46px;
+}
+
+.step2-toggle span {
+  width: 20px;
+  height: 20px;
+}
+
+.step2-toggle.active span {
+  transform: translateX(20px);
+}
+
+/* Notification Editor */
+.step2-notification-editor textarea {
+  min-height: 85px;
+  font-size: 13px;
+  padding: 10px;
+}
+
+/* Character Count and Errors */
+.step2-character-count {
+  font-size: 12px;
+}
+
+.step2-error {
+  font-size: 12px;
+}
+
+/* Sidebar */
+.step2-layout {
+  grid-template-columns: 250px minmax(0, 1fr);
+  gap: 22px;
+}
+
+.step2-sidebar {
+  padding: 23px 15px;
+  border-radius: 15px;
+}
+
+.step2-sidebar h5 {
+  font-size: 12px;
+  margin-bottom: 17px;
+}
+
+.step2-progress-list {
+  gap: 9px;
+}
+
+.step2-progress-item {
+  min-height: 45px;
+  padding: 8px 10px;
+  font-size: 13px;
+  gap: 9px;
+}
+
+.step2-step-number {
+  width: 22px;
+  height: 22px;
+  font-size: 12px;
+}
+
+/* Form Content Gap */
+.step2-form-content {
+  gap: 22px;
+}
+
+/* Bottom Buttons */
+.step2-go-back-btn,
+.step2-cancel-btn,
+.step2-next-btn {
+  padding: 11px 25px;
+  font-size: 14px;
+  border-radius: 8px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .step2-card {
+    padding: 20px;
+  }
+
+  .step2-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .step2-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .step2-full-width {
+    grid-column: auto;
+  }
+}
+
+/* ==============================
+   INPUT FOCUS BORDER
+================================ */
+
+.step2-field input:not([type="radio"]):focus,
+.step2-field select:focus,
+.step2-field textarea:focus,
+.step2-notification-editor textarea:focus {
+  border: 1px solid #c74616;
+  outline: none;
+  box-shadow: 0 0 0 2px #c74616;
+  transition: all 0.2s ease;
+}
+/* ==============================
+   EDITOR ORANGE FOCUS BORDER
+================================ */
+
+.step2-editor:focus-within,
+.step2-notification-editor:focus-within {
+  border: 1px solid #e64b18;
+  box-shadow: 0 0 0 2px rgba(230, 75, 24, 0.12);
+}
+
+/* Remove separate textarea border */
+.step2-editor textarea:focus,
+.step2-notification-editor textarea:focus {
+  outline: none;
+  border: none;
+  box-shadow: none;
+}
+
+/* Smooth effect */
+.step2-editor,
+.step2-notification-editor {
+  transition: all 0.2s ease;
+}
+
+
+/* State Multi Select */
+
+.state-multiselect {
+  position: relative;
+  width: 100%;
+}
+
+.state-select-btn {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 14px;
+  background: #ffffff;
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  font-size: 14px;
+  color: #495057;
+}
+
+.state-select-btn:hover {
+  border-color: #0d6efd;
+}
+
+.state-dropdown-list {
+  position: absolute;
+  top: calc(100% + 5px);
+  left: 0;
+  width: 100%;
+  max-height: 220px;
+  overflow-y: auto;
+  background: #ffffff;
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  z-index: 100;
+  padding: 6px 0;
+}
+
+.state-dropdown-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 14px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.state-dropdown-option:hover {
+  background: #f1f5f9;
+}
+
+.state-dropdown-option input {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: #0d6efd;
+}
+
+.selected-state-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.state-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  background: #e8f1ff;
+  color: #0d47a1;
+  border: 1px solid #c5dcff;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.state-chip button {
+  border: none;
+  background: transparent;
+  color: #0d47a1;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0;
+}
+.step2-field input[type="date"] {
+  cursor: pointer;
+}
+
+
+/* Custom Time Picker */
+
+.custom-time-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.custom-time-input {
+  width: 100%;
+  height: 44px;
+  padding: 10px 12px;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  background: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.custom-time-input:focus {
+  border-color: #0d6efd;
+}
+
+.custom-time-dropdown {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  display: flex;
+  width: 144px;
+  height: 320px;
+  background: #fff;
+  border: 1px solid #aaa;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+  z-index: 9999;
+  overflow: hidden;
+}
+
+.custom-time-column {
+  width: 50%;
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: none;
+}
+
+.custom-time-column::-webkit-scrollbar {
+  display: none;
+}
+
+.custom-time-option {
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 14px;
+  color: #222;
+  box-sizing: border-box;
+}
+
+.custom-time-option:hover {
+  background: #f1f3f5;
+}
+
+.custom-time-option.selected {
+  background: #0d6efd;
+  color: #fff;
+  font-weight: 600;
+  border: 2px solid #000;
+}
+
+.custom-time-column:first-child .custom-time-option.selected {
+  border-right: 1px solid #000;
+}
+
+.custom-time-column:last-child .custom-time-option.selected {
+  border-left: 1px solid #000;
+}
+
+
+/* State Multi-select Wrapper */
+.step2-multiselect-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+/* Input box */
+.step2-multiselect-input {
+  min-height: 44px;
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+/* Chips container */
+.step2-selected-chips {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  flex: 1;
+}
+
+/* Selected state chip */
+.step2-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #e8f2ff;
+  color: #2457a7;
+  border: 1px solid #c9ddff;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+/* Chip remove button */
+.step2-chip-remove {
+  border: none;
+  background: transparent;
+  color: #df4e19;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0;
+}
+
+/* Placeholder */
+.step2-multiselect-placeholder {
+  color: #6c757d;
+  font-size: 14px;
+}
+
+/* Dropdown arrow */
+.step2-multiselect-arrow {
+  color: #6c757d;
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+/* Dropdown list */
+.step2-multiselect-dropdown {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  width: 100%;
+  max-height: 240px;
+  overflow-y: auto;
+  background: #fff;
+  border: 1px solid #df4e19;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  z-index: 1000;
+}
+
+/* Each dropdown option */
+.step2-multiselect-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+/* Hover */
+.step2-multiselect-option:hover {
+  background: #f5f7fa;
+}
+
+/* Checkbox */
+.step2-multiselect-option input {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: #f58220;
+}
+
+/* Selected option */
+.step2-multiselect-option:has(input:checked) {
+  background: #df4e19;
+}
+
+
+/* State Multi Select */
+
+.state-multiselect-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.state-multiselect-input {
+  min-height: 44px;
+  width: 100%;
+  padding: 6px 38px 6px 10px;
+  border: 1px solid #ced4da;
+  border-radius: 5px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  position: relative;
+}
+
+.state-multiselect-input.active {
+  border-color: #df4e19;
+}
+
+.state-selected-chips {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  flex: 1;
+}
+
+.state-placeholder {
+  color: #777;
+  font-size: 14px;
+}
+
+.state-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 8px;
+  background: #fff;
+  color:#df4e19;
+  border-radius: 10px;
+  border: 1px solid #df4e19;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.state-chip-remove {
+  border: none;
+  background: transparent;
+  color: #df4e19;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.state-chip-remove:hover {
+  color: #dc3545;
+}
+
+.state-dropdown-icon {
+  position: absolute;
+  right: 12px;
+  top: 13px;
+  color: #666;
+  transition: transform 0.2s ease;
+}
+
+.state-dropdown-icon.rotated {
+  transform: rotate(180deg);
+}
+
+.state-multiselect-dropdown {
+  position: absolute;
+  top: calc(100% + 5px);
+  left: 0;
+  width: 100%;
+  max-height: 230px;
+  overflow-y: auto;
+  background: #fff;
+  border: 1px solid #df4e19;
+  border-radius: 5px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  z-index: 100;
+}
+
+.state-dropdown-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  font-size: 14px;
+  cursor: pointer;
+  color: #333;
+}
+
+.state-dropdown-option:hover {
+  background: #f2f6fc;
+}
+
+.state-dropdown-option.selected {
+  background: #faf3ee;
+  color: #df4e19;
+}
+
+.state-checkbox {
+  width: 17px;
+  height: 17px;
+  border: 1px solid #adb5bd;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.state-dropdown-option.selected .state-checkbox {
+  background: #df4e19;
+  border-color: #df4e19;
+  color: #fff;
+}
+
+
+/* Rich Text Toolbar - Plain Text Formatting */
+
+.step2-format-action {
+  border: none !important;
+  background: transparent !important;
+  padding: 0 !important;
+  margin-right: 18px;
+  color: #333 !important;
+  font-size: 14px;
+  cursor: pointer;
+  box-shadow: none !important;
+  outline: none;
+}
+
+.step2-format-bold {
+  font-weight: 700;
+}
+
+.step2-format-italic {
+  font-style: italic;
+  font-weight: 400;
+}
+
+.step2-format-link {
+  font-weight: 400;
+
+}
+
+.step2-format-action:hover {
+  background: transparent !important;
+  opacity: 0.75;
+}
+
+
+.custom-time-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.custom-time-input {
+  width: 100%;
+  padding-right: 40px !important;
+  cursor: pointer;
+}
+
+.custom-time-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #6c757d;
+  cursor: pointer;
+  z-index: 2;
+  width: 14px;
+  height: 14px;
+}
+
+.custom-time-icon:hover {
+  color: #0d6efd;
+}
+
+.step2-banner {
+  cursor: pointer;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.step2-banner {
+  position: relative;
+}
+
+.step2-banner-remove {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #dc3545;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 5;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.step2-banner-remove:hover {
+  background: #dc3545;
+  color: #ffffff;
+}
+.step2-toggle,
+.step2-toggle:focus,
+.step2-toggle:focus-visible,
+.step2-toggle:active {
+  outline: none !important;
+  box-shadow: none !important;
+  border: none !important;
+}

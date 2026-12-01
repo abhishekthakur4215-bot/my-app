@@ -1,0 +1,1295 @@
+
+/* =========================
+   MAIN PAGE
+========================= */
+
+.new-pledge-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #f7f8fa;
+  color: #101828;
+  font-family: inherit;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.new-pledge-header {
+  min-height: 168px;
+  padding: 45px 5.2%;
+  background: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 25px;
+  box-sizing: border-box;
+}
+
+.new-pledge-header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0 0 12px;
+  color: #000000;
+}
+
+.new-pledge-header p {
+  font-size: 14px;
+  margin: 0;
+  color: #101828;
+}
+
+.new-pledge-step-badge {
+  border: 1px solid #c74616;
+  color: #c74616;
+  border-radius: 30px;
+  padding: 10px 22px;
+  white-space: nowrap;
+  font-size: 16px;
+  margin-top: 15px;
+}
+
+/* =========================
+   BANNER
+========================= */
+
+.new-pledge-banner {
+  width: 100%;
+  height: 270px;
+  background: #082f66;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.new-pledge-banner.has-image {
+  display: block;
+}
+
+.new-pledge-banner-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.new-pledge-banner h2 {
+  font-size: 36px;
+  font-weight: 700;
+  text-align: center;
+  margin: 0;
+}
+
+.new-pledge-banner-camera {
+  position: absolute;
+  top: 25px;
+  right: 24px;
+  width: 40px;
+  height: 25px;
+  padding: 0;
+  border: none;
+  border-radius: 5px;
+  background: #009dff;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 5;
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+.new-pledge-content {
+  padding: 0 5.2% 40px;
+  box-sizing: border-box;
+}
+
+/* =========================
+   BACK BUTTON
+========================= */
+
+.new-pledge-back {
+  position: absolute;
+  margin-top: 32px;
+  margin-bottom: 20px;
+}
+
+.new-pledge-back-btn {
+  background: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 20px;
+  color: #101828;
+  cursor: pointer;
+  margin-top: 30px;
+}
+
+/* =========================
+   TITLE + IMAGE
+========================= */
+
+.new-pledge-title-section {
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+  margin-left: 8%;
+  margin-top: -43px;
+  position: relative;
+  z-index: 2;
+}
+
+.new-pledge-image-box {
+  width: 120px;
+  height: 120px;
+  min-width: 70px;
+  border: 1px solid #cccccc;
+  background: #ffffff;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin-top: 0;
+}
+
+.new-pledge-image-placeholder {
+  color: #dddddd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.new-pledge-image-placeholder svg {
+  stroke-width: 2.5;
+}
+
+
+
+.new-pledge-title-input-area {
+  flex: 0 1 80%;
+  min-width: 0;
+  margin-top: 96px;
+  margin-left: 90px;
+}
+
+
+
+ .ux4g-input-input {
+  height: 54px;
+  width: 100%;
+  box-sizing: border-box;
+
+  border-radius: 12px;
+  padding: 0 16px;
+  font-size: 14px;
+  background: #ffffff;
+}
+
+.new-pledge-title-count {
+  text-align: right;
+  color: #667085;
+  padding: 8px 4px 0;
+  font-size: 16px;
+}
+
+/* =========================
+   BODY GRID
+========================= */
+
+.new-pledge-body-layout {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 25px;
+  margin-top: 35px;
+  align-items: start;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+.new-pledge-sidebar {
+  background: #ffffff;
+  border: 1px solid #d9d9d9;
+  border-radius: 14px;
+  padding: 18px 12px;
+  box-sizing: border-box;
+  position: static;
+  width: 100%;
+}
+
+
+.new-pledge-sidebar h5 {
+  font-size: 12px;
+  color: #60758f;
+  font-weight: 700;
+  margin: 0 0 25px;
+}
+
+.new-pledge-progress-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.new-pledge-progress-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 15px;
+  border-radius: 8px;
+  min-height: 20px;
+  box-sizing: border-box;
+  color: #082f66;
+  font-size: 13px;
+}
+
+.new-pledge-progress-item.active {
+  background: #fff0eb;
+  color: #bd4617;
+  border-bottom: 1px solid #bd4617;
+}
+
+.new-pledge-step-number {
+  width: 25px;
+  height: 25px;
+  min-width: 25px;
+  border-radius: 50%;
+  background: #082f66;
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.new-pledge-progress-item.active .new-pledge-step-number {
+  background: #bd4617;
+}
+
+.new-pledge-step-text {
+  line-height: 1.4;
+}
+
+/* =========================
+   FORM CONTENT
+========================= */
+
+.new-pledge-form-content {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.new-pledge-form-card {
+  background: #ffffff !important;
+  border: 1px solid #d9d9d9;
+  border-radius: 22px !important;
+  padding: 40px;
+  box-sizing: border-box;
+  box-shadow: none;
+}
+
+.new-pledge-section-header {
+  padding-bottom: 30px;
+  margin-bottom: 35px;
+  border-bottom: 1px solid #d9d9d9;
+}
+
+.new-pledge-section-header h2 {
+  margin: 0;
+  color: #082f66;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* =========================
+   FORM FIELD
+========================= */
+
+.new-pledge-form-field {
+  margin-bottom: 30px;
+}
+
+.new-pledge-form-field:last-child {
+  margin-bottom: 0;
+}
+
+.new-pledge-form-field label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #101828;
+}
+
+.new-pledge-form-field p {
+  font-size: 14px;
+  margin: 0 0 12px;
+  color: #101828;
+}
+
+.new-pledge-required {
+  color: #c00035;
+}
+
+.new-pledge-optional {
+  color: #60758f;
+  font-size: 15px;
+  font-weight: 400;
+  font-style: italic;
+}
+
+/* =========================
+   CATEGORY DROPDOWN
+========================= */
+
+.new-pledge-category-dropdown {
+  width: 100%;
+  position: relative;
+}
+
+.new-pledge-native-select {
+  width: 100%;
+  min-height: 53px;
+  padding: 0 15px;
+  border: 1px solid #cccccc;
+  border-radius: 12px;
+  background: #ffffff;
+  color: #101828;
+  font-size: 14px;
+  cursor: pointer;
+  outline: none;
+}
+
+.new-pledge-native-select:focus {
+  border-color: #082f66;
+}
+
+/* =========================
+   EDITOR
+========================= */
+
+.new-pledge-editor {
+  border: 1px solid #cccccc;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.new-pledge-editor-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #f1f1f1;
+  padding: 10px;
+}
+
+.new-pledge-editor-toolbar button {
+  background: transparent;
+  border: none;
+  color: #60758f;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.new-pledge-editor-toolbar button:hover {
+  color: #082f66;
+}
+
+.new-pledge-editor textarea {
+  width: 100%;
+  height: 82px;
+  padding: 12px;
+  border: none;
+  outline: none;
+  resize: vertical;
+  font-size: 17px;
+  font-family: inherit;
+  box-sizing: border-box;
+  background: #ffffff;
+  color: #101828;
+}
+
+.new-pledge-editor textarea::placeholder {
+  color: #758397;
+}
+
+/* =========================
+   CHARACTER COUNT
+========================= */
+
+.new-pledge-character-count {
+  text-align: right;
+  color: #60758f;
+  font-size: 16px;
+  padding-top: 8px;
+}
+
+/* =========================
+   HELPER TEXT
+========================= */
+
+.new-pledge-help-text {
+  color: #60758f;
+  font-size: 15px;
+  margin-top: 20px;
+  line-height: 1.5;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1000px) {
+  .new-pledge-body-layout {
+    grid-template-columns: 240px minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .new-pledge-form-card {
+    padding: 25px;
+  }
+
+  .new-pledge-title-section {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .new-pledge-header {
+    flex-direction: column;
+    padding: 25px;
+  }
+
+  .new-pledge-header h1 {
+    font-size: 27px;
+  }
+
+  .new-pledge-header p {
+    font-size: 15px;
+  }
+
+  .new-pledge-step-badge {
+    margin-top: 0;
+  }
+
+  .new-pledge-banner {
+    height: 220px;
+  }
+
+  .new-pledge-banner h2 {
+    font-size: 27px;
+  }
+
+  .new-pledge-content {
+    padding: 0 20px 30px;
+  }
+
+  .new-pledge-back {
+    position: static;
+    margin: 25px 0;
+  }
+
+  .new-pledge-title-section {
+    margin-top: 0;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .new-pledge-title-input-area {
+    margin-top: 0;
+    width: 100%;
+  }
+
+  .new-pledge-body-layout {
+    grid-template-columns: 1fr;
+    margin-top: 30px;
+  }
+
+  .new-pledge-sidebar {
+    position: static;
+  }
+
+  .new-pledge-form-card {
+    padding: 25px 20px;
+  }
+
+  .new-pledge-section-header {
+    margin-bottom: 25px;
+  }
+}
+
+
+/* =========================
+   ADDED LANGUAGES
+========================= */
+
+.new-pledge-added-languages {
+  color: #60758f;
+  font-size: 14px;
+  margin-top: 10px !important;
+}
+
+/* =========================
+   ADD LANGUAGE BUTTON
+========================= */
+
+.new-pledge-add-language {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 35px;
+}
+
+.new-pledge-add-language button {
+  background: transparent;
+  border: none;
+  color: #0056a6;
+  font-size: 17px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* =========================
+   BOTTOM ACTION BUTTONS
+========================= */
+
+.new-pledge-bottom-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 60px;
+  padding-bottom: 35px;
+  gap: 730px;
+}
+
+.new-pledge-cancel-btn {
+  margin-left: auto;
+}
+
+.new-pledge-cancel-btn,
+.new-pledge-next-btn {
+  min-width: 100px;
+  height: 40px;
+  padding: 0 30px;
+  border: none;
+  border-radius: 10px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.new-pledge-cancel-btn {
+  background: #fbded4;
+  color: #101828;
+}
+
+.new-pledge-next-btn {
+  background: #c74616;
+  color: #ffffff;
+}
+
+.new-pledge-cancel-btn:hover {
+  background: #f5cfc2;
+}
+
+.new-pledge-next-btn:hover {
+  background: #a93810;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+  .new-pledge-bottom-actions {
+    margin-top: 35px;
+    gap: 15px;
+  }
+
+  .new-pledge-cancel-btn,
+  .new-pledge-next-btn {
+    padding: 0 18px;
+    font-size: 14px;
+  }
+}
+
+
+/* =================================
+   FORM VALIDATION ERROR MESSAGES
+================================= */
+
+.new-pledge-error {
+  color: #f97316;
+  font-size: 13px;
+  font-weight: 400;
+  margin-top: 6px;
+  margin-bottom: 0;
+  line-height: 1.4;
+  display: block;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .new-pledge-error {
+    font-size: 12px;
+  }
+}
+
+
+/* RICH TEXT EDITOR */
+
+.new-pledge-rich-editor {
+  min-height: 130px;
+  width: 100%;
+  padding: 14px;
+  outline: none;
+  border: none;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #333;
+  background: #fff;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+}
+
+.new-pledge-rich-editor:empty::before {
+  content: attr(data-placeholder);
+  color: #999;
+  pointer-events: none;
+}
+
+.new-pledge-rich-editor:focus {
+  outline: none;
+}
+
+.new-pledge-rich-editor a {
+  color: #2563eb;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.new-pledge-rich-editor b,
+.new-pledge-rich-editor strong {
+  font-weight: bold;
+}
+
+.new-pledge-rich-editor i,
+.new-pledge-rich-editor em {
+  font-style: italic;
+}
+
+.new-pledge-language-block {
+  width: 100%;
+  margin-bottom: 24px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.new-pledge-language-block:last-of-type {
+  border-bottom: none;
+}
+
+
+.new-pledge-rich-editor {
+  min-height: 130px;
+  width: 100%;
+  padding: 14px;
+  outline: none;
+  border: none;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #333;
+  background: #fff;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+}
+
+.new-pledge-rich-editor:empty::before {
+  content: attr(data-placeholder);
+  color: #999;
+  pointer-events: none;
+}
+
+.new-pledge-rich-editor:focus {
+  outline: none;
+}
+
+.new-pledge-rich-editor a {
+  color: #2563eb;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.new-pledge-rich-editor b,
+.new-pledge-rich-editor strong {
+  font-weight: bold;
+}
+
+.new-pledge-rich-editor i,
+.new-pledge-rich-editor em {
+  font-style: italic;
+}
+
+
+/* Language Section Wrapper */
+.new-pledge-language-wrapper {
+  position: relative;
+  padding-left: 42px;
+  margin-bottom: 24px;
+  width: 100%;
+}
+
+/* Language Section */
+.new-pledge-language-block {
+  width: 100%;
+}
+
+
+/* Language Section Wrapper */
+.new-pledge-language-wrapper {
+  position: relative;
+  width: 100%;
+  padding-left: 0;
+  padding-bottom: 45px;
+  margin-bottom: 24px;
+}
+
+/* Language Section */
+.new-pledge-language-block {
+  width: 100%;
+}
+
+/* Delete Button - Bottom Right */
+.new-pledge-delete-language {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: transparent;
+  color: #dc3545;
+
+  border: none;
+  border-radius: 5px;
+
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Hover Effect */
+.new-pledge-delete-language:hover {
+  background: #fff0f0;
+  color: #b02a37;
+}
+
+/* SVG Icon */
+.new-pledge-delete-language svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* Validation Error Message */
+.new-pledge-error {
+  color: #dc2626 !important;
+  font-size: 13px;
+  font-weight: 500;
+  margin-top: 6px;
+  display: block;
+}
+
+
+/* ==============================
+   IMAGE UPLOAD PREVIEW
+================================ */
+
+/* Banner image */
+.new-pledge-banner {
+  position: relative;
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+}
+
+/* Banner preview text */
+.new-pledge-banner-preview-text {
+  color: #ffffff;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.7);
+  position: relative;
+  z-index: 1;
+}
+
+/* Banner camera button */
+.new-pledge-banner-camera,
+.new-pledge-image-camera {
+  cursor: pointer;
+}
+
+/* Pledge image container */
+.new-pledge-image-box {
+  position: relative;
+}
+
+
+/* Image upload box */
+.new-pledge-image-box {
+  position: relative;
+}
+
+/* Camera upload icon */
+.new-pledge-camera-btn {
+  position: absolute;
+  top: -10px;
+  right: -16px;
+  width: 40px;
+  height: 40px;
+  background: #0095ff;
+  border: none;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 5;
+  padding: 0;
+}
+
+.new-pledge-camera-btn img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.new-pledge-camera-btn:hover {
+  background: #007fe0;
+}
+
+
+/* Image placeholder */
+.new-pledge-image-placeholder {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Uploaded pledge image */
+.new-pledge-image-preview {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  border-radius: inherit;
+}
+
+/* Image upload errors */
+.new-pledge-image-error {
+  position: relative;
+  z-index: 2;
+  margin-top: 8px;
+}
+
+
+/* ==============================
+   IMAGE PREVIEW
+================================ */
+
+.new-pledge-banner {
+  position: relative;
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+}
+
+.new-pledge-image-box {
+  position: relative;
+}
+
+.new-pledge-image-placeholder {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.new-pledge-image-preview {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: inherit;
+}
+
+.new-pledge-banner-preview-text {
+  position: relative;
+  z-index: 1;
+  color: #fff;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.7);
+}
+
+/* ==============================
+   REMOVE IMAGE CROSS BUTTONS
+================================ */
+
+.new-pledge-remove-banner,
+.new-pledge-remove-pledge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 10;
+
+  width: 30px;
+  height: 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 50%;
+
+  background: #fff;
+  color: #e53935;
+
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1;
+
+  cursor: pointer;
+
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  transition: background 0.2s ease;
+}
+
+.new-pledge-remove-banner:hover,
+.new-pledge-remove-pledge:hover {
+  background: #fee2e2;
+}
+
+.new-pledge-banner-camera,
+.new-pledge-image-camera {
+  cursor: pointer;
+}
+
+.new-pledge-image-error {
+  position: relative;
+  z-index: 2;
+  margin-top: 8px;
+}
+
+/* ==============================
+   INPUT HOVER HEIGHT INCREASE
+================================ */
+
+/* Normal input */
+.new-pledge-title-input-area .ux4g-input-input {
+  min-height: 54px;
+  transition: height 0.3s ease;
+}
+
+/* Rich text editor */
+.new-pledge-rich-editor {
+  min-height: 130px;
+  transition: height 0.3s ease;
+  overflow-y: auto;
+  resize: vertical;
+}
+
+/* Dropdown Focus Highlight */
+.new-pledge-native-select:focus {
+  border: 1px solid #c74616 !important;
+  outline: none;
+  box-shadow: 0 0 0 1px #c74616;
+}
+
+/* Rich Editor Focus */
+.new-pledge-editor:focus-within {
+  border: 1px solid #c74616;
+  box-shadow: 0 0 0 1px #c74616;
+}
+
+/* Editor content */
+.new-pledge-rich-editor:focus {
+  outline: none;
+  border: none;
+}
+
+
+/* ==============================
+   REDUCE BOTH CARDS SIZE
+================================ */
+
+/* Card overall size */
+.new-pledge-form-card {
+  padding: 28px !important;
+  border-radius: 16px !important;
+}
+
+/* Card heading */
+.new-pledge-section-header {
+  padding-bottom: 18px;
+  margin-bottom: 22px;
+}
+
+.new-pledge-section-header h2 {
+  font-size: 18px;
+}
+
+/* Form field spacing */
+.new-pledge-form-field {
+  margin-bottom: 20px;
+}
+
+/* Labels */
+.new-pledge-form-field label {
+  font-size: 14px;
+  margin-bottom: 7px;
+}
+
+/* Description text */
+.new-pledge-form-field p {
+  font-size: 14px;
+  margin-bottom: 9px;
+}
+
+/* ==============================
+   REDUCE INPUT & DROPDOWN SIZE
+================================ */
+
+/* Category and language dropdown */
+.new-pledge-native-select {
+  min-height: 44px;
+  padding: 0 12px;
+  font-size: 14px;
+  border-radius: 9px;
+}
+
+/* Pledge title input */
+.new-pledge-title-input-area .ux4g-input-input {
+  height: 46px;
+  min-height: 46px;
+  font-size: 14px;
+  padding: 0 12px;
+}
+
+/* ==============================
+   REDUCE RICH TEXT EDITOR
+================================ */
+
+.new-pledge-rich-editor {
+  min-height: 100px;
+  font-size: 12px;
+  padding: 11px;
+  line-height: 1.5;
+}
+
+/* Editor toolbar */
+.new-pledge-editor-toolbar {
+  padding: 7px 10px;
+  gap: 11px;
+}
+
+.new-pledge-editor-toolbar button {
+  font-size: 14px;
+}
+
+/* ==============================
+   REDUCE CHARACTER COUNT & HELP TEXT
+================================ */
+
+.new-pledge-character-count {
+  font-size: 13px;
+  padding-top: 6px;
+}
+
+.new-pledge-help-text {
+  font-size: 12px;
+  margin-top: 12px;
+  line-height: 1.4;
+}
+
+/* ==============================
+   LANGUAGE SECTION SPACING
+================================ */
+
+.new-pledge-language-wrapper {
+  padding-bottom: 35px;
+  margin-bottom: 18px;
+}
+
+.new-pledge-language-block {
+  margin-bottom: 15px;
+}
+
+/* Add language button */
+.new-pledge-add-language {
+  margin-top: 22px;
+}
+
+.new-pledge-add-language button {
+  font-size: 14px;
+}
+
+/* Delete language icon */
+.new-pledge-delete-language {
+  width: 32px;
+  height: 32px;
+}
+
+.new-pledge-delete-language svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* Error messages */
+.new-pledge-error {
+  font-size: 11px;
+}
+
+
+
+/* Image + Title positioning */
+.new-pledge-title-section {
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+  margin-left: 9%;
+  margin-top: -43px;
+  position: relative;
+  z-index: 2;
+}
+
+/* Pledge image box */
+.new-pledge-image-box {
+  width: 150px;
+  height: 150px;
+  min-width: 150px;
+  margin-top: 0;
+}
+
+/* Title input - image ke right side */
+.new-pledge-title-input-area {
+  flex: 1;
+  min-width: 0;
+  margin-top: 96px;
+  margin-left: 0;
+}
+
+/* Sidebar and form alignment */
+.new-pledge-body-layout {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  gap: 30px;
+  margin-top: 35px;
+  align-items: start;
+}
+
+/* Responsive positioning */
+@media (max-width: 768px) {
+  .new-pledge-title-section {
+    margin-left: 0;
+    margin-top: 0;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .new-pledge-image-box {
+    width: 120px;
+    height: 120px;
+    min-width: 120px;
+  }
+
+  .new-pledge-title-input-area {
+    width: 100%;
+    margin-top: 0;
+  }
+
+  .new-pledge-body-layout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-top: 30px;
+  }
+}
+
+.new-pledge-banner {
+  cursor: pointer;
+}
+
+
+/* IMAGE PLACEHOLDER SVG */
+.image-placeholder-icon {
+  width: 64px;
+  height: 64px;
+  display: block;
+  flex-shrink: 0;
+}
+
+/* CAMERA SVG ICON */
+.pledge-camera-icon {
+  width: 24px;
+  height: 24px;
+  display: block;
+  flex-shrink: 0;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+  .image-placeholder-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .pledge-camera-icon {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+
+.new-pledge-image-placeholder {
+  cursor: pointer;
+}
+
+.new-pledge-image-placeholder:hover {
+  opacity: 0.85;
+}
+
+.new-pledge-image-placeholder:focus-visible {
+  outline: 2px solid #0095ff;
+  outline-offset: 3px;
+}
+
+.image-placeholder-icon {
+  width: 64px;
+  height: 64px;
+  display: block;
+  flex-shrink: 0;
+}
+
+.pledge-camera-icon {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .image-placeholder-icon {
+    width: 48px;
+    height: 48px;
+  }
+}

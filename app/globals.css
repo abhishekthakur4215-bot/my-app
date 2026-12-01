@@ -1,0 +1,371 @@
+
+/* Main Page */
+
+.pledge-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #ffffff;
+  position: relative;
+  padding-bottom: 40px;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+
+.pledge-header {
+  height: 168px;
+  width: 100%;
+  background: #082e63;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 40px;
+}
+
+.pledge-header h1 {
+  color: #ffffff;
+  font-size: 40px;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Search Container */
+
+.pledge-search-container {
+  width: 84%;
+  height: 35px;
+  min-height: 70px;
+  margin: -39px auto 0;
+  background: #ffffff;
+  border-radius: 11px;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  position: relative;
+  z-index: 2;
+  overflow: hidden;
+}
+
+.pledge-search-field,
+.pledge-date-field {
+  flex: 1;
+  min-width: 0;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.pledge-search-field {
+  border-right: 2px solid #eeeeee;
+}
+
+.pledge-date-field:nth-of-type(2) {
+  border-right: 2px solid #eeeeee;
+}
+
+.pledge-search-field label,
+.pledge-date-field label {
+  font-size: 12px;
+  color: #858585;
+}
+
+.pledge-search-field input,
+.pledge-date-field input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #111111;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.pledge-search-field input::placeholder {
+  color: #aaaaaa;
+}
+
+.pledge-search-btn {
+  width: 78px;
+  min-width: 78px;
+  height: 81px;
+  border: none;
+  background: #f45136;
+  color: #ffffff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Main Content */
+
+.pledge-content {
+  width: 84%;
+  margin: 29px auto 0;
+}
+
+/* Top Actions */
+
+.pledge-top-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.pledge-back-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  background: transparent;
+  font-size: 19px;
+  color: #111111;
+  cursor: pointer;
+  padding: 8px 4px;
+}
+
+.pledge-create-btn {
+  padding: 11px 21px !important;
+  border-radius: 10px !important;
+  font-size: 15px !important;
+  background: #c94313 !important;
+  border: none;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+/* Tabs */
+
+.pledge-tabs {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 58px;
+  margin: 30px 0 38px;
+  flex-wrap: wrap;
+}
+
+.pledge-tab {
+  position: relative;
+  background: transparent;
+  border: none;
+  padding: 10px 0 13px;
+  color: #777777;
+  font-size: 19px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.pledge-tab.active {
+  color: #c94313;
+  font-weight: 600;
+}
+
+.pledge-tab.active::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: #c94313;
+}
+
+/* Cards Grid */
+
+.pledge-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 29px;
+}
+
+/* Existing UX4G Card Classes */
+
+.pledge-card.ux4g-card {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.pledge-card.ux4g-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.09);
+}
+
+.pledge-card .ux4g-card-header {
+  padding: 0;
+  width: 100%;
+}
+
+.pledge-card .ux4g-card-header-img {
+  width: 100%;
+  height: 190px;
+  overflow: hidden;
+  background: #ffffff;
+  border-radius: 0 !important;
+}
+
+.pledge-card .ux4g-card-header-image {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  background: #ffffff;
+  border-radius: 0 !important;
+}
+
+.pledge-image-placeholder {
+  width: 100%;
+  height: 100%;
+  background: #ffdfda;
+}
+
+.pledge-card .ux4g-card-body {
+  padding: 16px 20px 18px;
+  flex: 1;
+}
+
+.pledge-card .ux4g-card-body-inner {
+  width: 100%;
+  min-width: 0;
+}
+
+/* Card Details */
+
+.pledge-card-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #111111;
+  margin-bottom: 14px;
+}
+
+.pledge-card-link {
+  display: block;
+  color: #008bfa;
+  font-size: 17px;
+  text-decoration: underline;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  margin-bottom: 17px;
+}
+
+.pledge-card-divider {
+  width: 100%;
+  height: 1px;
+  background: #ececec;
+  margin-bottom: 14px;
+}
+
+/* Dates */
+
+.pledge-date-details {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.pledge-date-icon {
+  color: #666666;
+  padding-top: 2px;
+}
+
+.pledge-date-item {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 3px;
+}
+
+.pledge-date-item span {
+  font-size: 13px;
+  color: #374151;
+}
+
+.pledge-date-item strong {
+  color: #c94313;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.pledge-card .ux4g-card-footer {
+  display: none;
+}
+
+/* Empty State */
+
+.pledge-empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 50px;
+  color: #777777;
+  font-size: 18px;
+}
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+  .pledge-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pledge-tabs {
+    gap: 25px;
+  }
+}
+
+@media (max-width: 650px) {
+  .pledge-header {
+    height: 140px;
+  }
+
+  .pledge-header h1 {
+    font-size: 36px;
+  }
+
+  .pledge-search-container {
+    width: 92%;
+    flex-wrap: wrap;
+    overflow: visible;
+  }
+
+  .pledge-search-field,
+  .pledge-date-field {
+    flex-basis: 100%;
+    padding: 14px;
+    border-right: none !important;
+    border-bottom: 1px solid #eeeeee;
+  }
+
+  .pledge-search-btn {
+    width: 40px;
+    height: 40px;
+  }
+
+  .pledge-content {
+    width: 92%;
+  }
+
+  .pledge-card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pledge-tabs {
+    justify-content: flex-start;
+    gap: 20px;
+  }
+
+  .pledge-tab {
+    font-size: 15px;
+  }
+}

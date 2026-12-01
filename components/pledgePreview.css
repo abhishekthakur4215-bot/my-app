@@ -1,0 +1,353 @@
+/* =========================================
+   FULL PLEDGE PREVIEW & DETAIL VIEW
+========================================= */
+
+.pledge-preview-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #ffffff;
+  color: #101828;
+  font-family: inherit;
+}
+
+.pledge-preview-banner {
+  width: 100%;
+  height: 246px;
+  background-color: #002b62;
+  overflow: hidden;
+}
+
+.pledge-preview-banner-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.pledge-preview-container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 24px 28px 56px;
+  box-sizing: border-box;
+}
+
+.pledge-preview-avatar-wrap {
+  margin-top: -66px;
+  margin-bottom: 18px;
+  position: relative;
+  z-index: 2;
+}
+
+.pledge-preview-avatar-img,
+.pledge-preview-avatar-badge {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 2px solid #f2f4f7;
+  box-shadow: 0 4px 12px rgba(16, 24, 40, 0.12);
+  object-fit: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.pledge-preview-avatar-default-img {
+  width: 76%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.pledge-preview-avatar-badge {
+  gap: 2px;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.pledge-preview-avatar-my {
+  color: #e6531b;
+}
+
+.pledge-preview-avatar-bharat {
+  color: #15803d;
+}
+
+.pledge-preview-top-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: #344054;
+  cursor: pointer;
+}
+
+.pledge-preview-top-back:hover {
+  color: #002b62;
+}
+
+.pledge-preview-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #000000;
+  margin: 24px 0 28px;
+  line-height: 1.3;
+  word-break: break-word;
+}
+
+.pledge-preview-section {
+  margin: 0;
+}
+
+.pledge-preview-section-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #000000;
+  margin: 0 0 16px;
+}
+
+.pledge-preview-subtitle {
+  font-size: 15px;
+  font-weight: 700;
+  color: #000000;
+  margin: 0 0 10px;
+}
+
+.pledge-preview-field {
+  min-width: 0;
+}
+
+.pledge-preview-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 400;
+  color: #667085;
+  margin-bottom: 6px;
+}
+
+.pledge-preview-value {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #101828;
+  line-height: 1.5;
+  word-break: break-word;
+}
+
+.preview-value-text,
+.pledge-preview-rich-text {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 400;
+  color: #101828;
+  line-height: 1.6;
+  word-break: break-word;
+}
+
+.pledge-preview-rich-text a {
+  color: #c84313;
+  text-decoration: underline;
+}
+
+.pledge-preview-divider {
+  border: none;
+  border-top: 1px solid #eaecf0;
+  margin: 22px 0;
+}
+
+.pledge-preview-subdivider {
+  margin: 18px 0;
+}
+
+.pledge-preview-languages-field {
+  margin-top: 16px;
+}
+
+.pledge-preview-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pledge-preview-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: 6px;
+  background: #fdf0eb;
+  color: #101828;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.pledge-preview-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px 24px;
+}
+
+.pledge-preview-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px 24px;
+}
+
+.pledge-preview-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 24px;
+}
+
+.pledge-preview-mt {
+  margin-top: 16px;
+}
+
+.pledge-preview-display-value .pledge-preview-value {
+  max-width: 280px;
+}
+
+.pledge-preview-cert-card {
+  width: 158px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 18px 14px 14px;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  box-sizing: border-box;
+}
+
+.pledge-preview-pdf-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pledge-preview-cert-filename {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 500;
+  color: #101828;
+  line-height: 1.35;
+  word-break: break-word;
+}
+
+.pledge-preview-cert-download {
+  width: 100%;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: #ffffff;
+  border: 1px solid #e3a087;
+  border-radius: 6px;
+  color: #c84313;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pledge-preview-cert-download:hover {
+  background: #fff7f4;
+}
+
+.pledge-preview-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 28px;
+  flex-wrap: wrap;
+}
+
+.pledge-preview-footer-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.pledge-preview-btn-goback {
+  min-width: 96px;
+  height: 40px;
+  padding: 0 22px;
+  border: none;
+  border-radius: 8px;
+  background: #fce8e1;
+  color: #101828;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pledge-preview-btn-goback:hover {
+  background: #f9d8cc;
+}
+
+.pledge-preview-btn-outline {
+  min-width: 84px;
+  height: 40px;
+  padding: 0 20px;
+  border: 1px solid #e3a087;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #c84313;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pledge-preview-btn-outline:hover {
+  background: #fff7f4;
+}
+
+.pledge-preview-btn-primary {
+  min-width: 96px;
+  height: 40px;
+  padding: 0 24px;
+  border: none;
+  border-radius: 8px;
+  background: #c84313;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pledge-preview-btn-primary:hover {
+  background: #ad360e;
+}
+
+@media (max-width: 900px) {
+  .pledge-preview-grid-4,
+  .pledge-preview-grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .pledge-preview-banner {
+    height: 160px;
+  }
+
+  .pledge-preview-container {
+    padding: 20px 16px 40px;
+  }
+
+  .pledge-preview-grid-4,
+  .pledge-preview-grid-3,
+  .pledge-preview-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
